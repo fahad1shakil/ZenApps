@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+
+.inter {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.active{
+  text-decoration: underline;
+  color: blueviolet;
+}
+
+.logo-link {
+text-decoration: none;
+}
+
+body{
+  background-color: #f5f4f4;
+}
+
+footer{
+  background-color: white;
+}
